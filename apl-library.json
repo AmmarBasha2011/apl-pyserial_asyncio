@@ -1,0 +1,20 @@
+{
+  "name": "pyserial_asyncio",
+  "package": "pyserial-asyncio",
+  "version": "1.0.0",
+  "title": "مكتبة pyserial_asyncio — مكتبة serial_asyncio للغة APL للغة APL",
+  "description": "مكتبة serial_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة serial_asyncio.",
+  "entry": "pyserial_asyncio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyserial-asyncio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyserial_asyncio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyserial_asyncio"
+}
