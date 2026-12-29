@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pyserial_asyncio للغة APL
 
 مكتبة serial_asyncio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `serial_asyncio`.
